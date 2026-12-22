@@ -1,4 +1,4 @@
-# wsl-to-windows-transfer
+# WSL to Windows File Transfer
 
 A lightweight Bash utility for WSL (Windows Subsystem for Linux) that transfers files and directories directly to any Windows folder—without needing to manually translate paths to `/mnt/...`.
 
